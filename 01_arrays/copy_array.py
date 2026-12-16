@@ -31,5 +31,5 @@ arr5[1] = 7
 
 print(arr5)  # [2 7 8 1 3]
 print(arr6)  # [2 6 8 1 3]
-print(id(arr5))
-print(id(arr6))
+print(id(arr5))  # 2335034304496
+print(id(arr6))  # 2335034299504
