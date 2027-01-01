@@ -10,7 +10,7 @@ def update(x):
     x=8
     print(id(x))
     print("x", x)
-
+#in python everything is an object and variables are references to those objects. When you pass a variable to a function, you are passing the reference to that object. If you change the value of the variable inside the function, it will not affect the original variable outside the function.
 a = 10
 print(id(a))
 update(a)
