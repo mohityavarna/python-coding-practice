@@ -14,4 +14,28 @@ def update(x):
 a = 10
 print(id(a))
 update(a)
-print("a", a)
+print("a", a) 
+
+def update_list(lst):
+    print(id(lst))
+    
+    lst[1] = 25
+    print(id(lst))
+    print("x", lst)
+
+lst = [10, 20, 30]
+print(id(lst))
+update_list(lst)
+print("lst", lst)
+
+def test(lst):
+    lst.append(40)
+    lst = [50, 60, 70]
+    lst.append(80)
+    print("Inside:", lst)
+
+numbers = [10, 20, 30]
+
+test(numbers)
+
+print("Outside:", numbers)
